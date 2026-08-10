@@ -1,0 +1,18 @@
+= Resumen del registro de soporte
+:allow-uri-read: 
+
+
+Es necesario registrarse en el servicio de soporte técnico para recibir soporte técnico específico sobre la implementación local de la NetApp Console y sus soluciones de almacenamiento y servicios de datos.
+
+
+
+[[support-registration-overview]]
+== Resumen del registro de soporte
+
+Existen dos formas de registro para activar el derecho a la asistencia:
+
+* Registrar el número de serie de tu cuenta de NetApp Console (tu número de serie de 20 dígitos 960xxxxxxxxx que se encuentra en la página de recursos de soporte de la consola).
++
+Este es tu identificador único de suscripción de soporte para cualquier servicio dentro de la Consola. Cada cuenta de la Consola debe estar registrada.
+
+

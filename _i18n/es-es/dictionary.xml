@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<blocks>
+  <block id="edd15fbeb7b2dffa163336ecd4f3e80c" category="doc">Utiliza las opciones de autoservicio</block>
+  <block id="e1b60c2ad9c154960f01bfe202788f74" category="paragraph">NetApp ofrece soporte para la implementación local de NetApp Console de varias maneras. Hay disponibles amplias opciones gratuitas de autoayuda las 24/7, como artículos de la base de conocimientos (KB) y un foro de la comunidad. Tu registro de soporte incluye soporte técnico remoto a través de tickets web.</block>
+  <block id="5e4b821a1a82558dead1ef6961e90666" category="paragraph">Estas opciones están disponibles de forma gratuita, las 24 horas del día, los 7 días de la semana:</block>
+  <block id="5b6cf869265c13af8566f192b4ab3d2a" category="list-text">Documentación</block>
+  <block id="5bb94d173380c00577f5e04b6f26bb94" category="paragraph">La documentación de la NetApp Console que estás viendo ahora.</block>
+  <block id="19111351b69b6b15668130b38b7f6038" category="inline-link">Base de conocimientos</block>
+  <block id="942c9249796cf6b78c981ebf15195809" category="list-text"><block ref="942c9249796cf6b78c981ebf15195809" category="inline-link-rx"></block></block>
+  <block id="0e20091afcea2d83d0033a933ba85092" category="paragraph">Busca en la base de conocimientos de NetApp para encontrar artículos útiles y solucionar problemas.</block>
+  <block id="14526abd8bda5af347775025cd5342cf" category="inline-link">Comunidades</block>
+  <block id="410fdb9caa9c64da2ff3f88f4836960d" category="list-text"><block ref="410fdb9caa9c64da2ff3f88f4836960d" category="inline-link-rx"></block></block>
+  <block id="777d75a90b107e4f18469f82c4f81fe2" category="paragraph">Únete a la comunidad de NetApp Console para seguir las discusiones en curso o crear nuevas.</block>
+  <block id="0b0e252af8897fbe981ec6682d2aa33b" category="doc">Resumen del registro de soporte</block>
+  <block id="c3bd989c2b5ac8d3c39d676c243f24c8" category="paragraph">Es necesario registrarse en el servicio de soporte técnico para recibir soporte técnico específico sobre la implementación local de la NetApp Console y sus soluciones de almacenamiento y servicios de datos.</block>
+  <block id="192054ad7601240a3e8be54cc5cc548e" category="paragraph">Existen dos formas de registro para activar el derecho a la asistencia:</block>
+  <block id="869a868c87f6fb61410cfd773b4f1bab" category="list-text">Registrar el número de serie de tu cuenta de NetApp Console (tu número de serie de 20 dígitos 960xxxxxxxxx que se encuentra en la página de recursos de soporte de la consola).</block>
+  <block id="be0b51de4268d87101344aa0368b4403" category="paragraph">Este es tu identificador único de suscripción de soporte para cualquier servicio dentro de la Consola. Cada cuenta de la Consola debe estar registrada.</block>
+  <block id="ef5915c0fd287d47e033f66df5168a2d" category="sidebar">La implementación local de NetApp Console ofrece a los equipos una gestión inteligente de la flota en entornos locales desde un único plano de control seguro. Explora la documentación por función o usa la búsqueda para encontrar contenido.</block>
+  <block id="fe908ff50fedb21b0879418bfa836719" category="sidebar">NetApp Console la implementación local ofrece a los equipos una gestión inteligente de la flota en entornos locales desde un único plano de control seguro.</block>
+  <block id="fae210aa9f9d8906ee39264d97001f11" category="sidebar">NetApp Console implementación local</block>
+  <block id="b1c94ca2fbc3e78fc30069c8d0f01680" category="sidebar">Todo</block>
+  <block id="db974238714ca8de634a7ce1d083a14f" category="sidebar">API</block>
+  <block id="000fa64b9d4129e5c8d4065ad88f7816" category="sidebar">Implementación local de NetApp Console</block>
+  <block id="83f1d9ca1a0c4c2fc51a371c0d773f76" category="sidebar">Protection</block>
+  <block id="d4235acc6cfb5ad04f208b8c67cc4f11" category="sidebar">NetApp Console la implementación local ofrece a los equipos una gestión inteligente de la flota en entornos locales desde un único plano de control seguro.</block>
+  <block id="cc6088539286339733631d73fb51774b" category="sidebar">NetApp Backup and Recovery</block>
+  <block id="231d0185318cf25dc336c3835730b9dc" category="sidebar">Protege y recupera tus recursos de ONTAP.</block>
+  <block id="2552252bf4a8c9e15e4b1a3811386d74" category="sidebar">NetApp Documentación de la API de implementación local de NetApp Console</block>
+  <block id="c8a24b7035b964928d14fa8f2946396a" category="sidebar">Administra y gestiona mediante programación tu implementación local de NetApp Console y los recursos de almacenamiento utilizando la API de implementación local de NetApp Console.</block>
+  <block id="c8687cc8b0048d02ed49a88bc671ffa6" category="sidebar">NetApp Console notas de la versión sobre la implementación local</block>
+  <block id="986fa776fdb2bf5c17fa6df68739dcd7" category="sidebar">NetApp Console notas de la versión de la implementación local ofrecen información sobre las nuevas funciones, mejoras y problemas resueltos en las últimas versiones.</block>
+</blocks>

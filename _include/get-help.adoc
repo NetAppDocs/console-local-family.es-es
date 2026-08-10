@@ -1,0 +1,26 @@
+= Utiliza las opciones de autoservicio
+:allow-uri-read: 
+
+
+NetApp ofrece soporte para la implementación local de NetApp Console de varias maneras. Hay disponibles amplias opciones gratuitas de autoayuda las 24/7, como artículos de la base de conocimientos (KB) y un foro de la comunidad. Tu registro de soporte incluye soporte técnico remoto a través de tickets web.
+
+
+
+[[use-self-support-options]]
+== Utiliza las opciones de autoservicio
+
+Estas opciones están disponibles de forma gratuita, las 24 horas del día, los 7 días de la semana:
+
+* Documentación
++
+La documentación de la NetApp Console que estás viendo ahora.
+
+* https://kb.netapp.com/Cloud/BlueXP["Base de conocimientos"^]
++
+Busca en la base de conocimientos de NetApp para encontrar artículos útiles y solucionar problemas.
+
+* http://community.netapp.com/["Comunidades"^]
++
+Únete a la comunidad de NetApp Console para seguir las discusiones en curso o crear nuevas.
+
+

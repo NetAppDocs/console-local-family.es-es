@@ -1,0 +1,41 @@
+---
+product-family:
+  title: NetApp Console implementación local
+  lead: La implementación local de NetApp Console ofrece a los equipos una gestión
+    inteligente de la flota en entornos locales desde un único plano de control seguro.
+    Explora la documentación por función o usa la búsqueda para encontrar contenido.
+  summary: NetApp Console la implementación local ofrece a los equipos una gestión
+    inteligente de la flota en entornos locales desde un único plano de control seguro.
+  sidebarlinks:
+  - title: Todo
+    tags: all
+    class: active
+  - title: API
+    tags: api
+  - title: Implementación local de NetApp Console
+    tags: console-local
+  - title: Protection
+    tags: data services
+  tiles:
+  - title: NetApp Console implementación local
+    url: "../console-local/index.html"
+    summary: NetApp Console la implementación local ofrece a los equipos una gestión
+      inteligente de la flota en entornos locales desde un único plano de control
+      seguro.
+    tags: all, console-local
+  - title: NetApp Backup and Recovery
+    url: "../data-services-backup-recovery/index.html"
+    summary: Protege y recupera tus recursos de ONTAP.
+    tags: all, data services
+  - title: NetApp Documentación de la API de implementación local de NetApp Console
+    url: "../console-local-automation/index.html"
+    summary: Administra y gestiona mediante programación tu implementación local de
+      NetApp Console y los recursos de almacenamiento utilizando la API de implementación
+      local de NetApp Console.
+    tags: all, api
+  - title: NetApp Console notas de la versión sobre la implementación local
+    url: "../console-local-relnotes/index.html"
+    summary: NetApp Console notas de la versión de la implementación local ofrecen
+      información sobre las nuevas funciones, mejoras y problemas resueltos en las
+      últimas versiones.
+    tags: all
