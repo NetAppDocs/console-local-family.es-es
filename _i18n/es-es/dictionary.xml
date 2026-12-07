@@ -30,4 +30,6 @@
   <block id="c8a24b7035b964928d14fa8f2946396a" category="sidebar">Administra y gestiona mediante programación tu implementación local de NetApp Console y los recursos de almacenamiento utilizando la API de implementación local de NetApp Console.</block>
   <block id="c8687cc8b0048d02ed49a88bc671ffa6" category="sidebar">NetApp Console notas de la versión sobre la implementación local</block>
   <block id="986fa776fdb2bf5c17fa6df68739dcd7" category="sidebar">NetApp Console notas de la versión de la implementación local ofrecen información sobre las nuevas funciones, mejoras y problemas resueltos en las últimas versiones.</block>
+  <block id="19cbafc0246850c97323cac4fb786794" category="sidebar">NetApp Disaster Recovery</block>
+  <block id="503eabfbc1bc21c0b9830eb485cbcb83" category="sidebar">Implementa una solución completa de protección ante desastres para tus cargas de trabajo de VMware.</block>
 </blocks>

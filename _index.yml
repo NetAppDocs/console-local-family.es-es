@@ -27,6 +27,11 @@ product-family:
     url: "../data-services-backup-recovery/index.html"
     summary: Protege y recupera tus recursos de ONTAP.
     tags: all, data services
+  - title: NetApp Disaster Recovery
+    url: "../data-services-disaster-recovery/index.html"
+    summary: Implementa una solución completa de protección ante desastres para tus
+      cargas de trabajo de VMware.
+    tags: all, data services
   - title: NetApp Documentación de la API de implementación local de NetApp Console
     url: "../console-local-automation/index.html"
     summary: Administra y gestiona mediante programación tu implementación local de
